@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-brand-maroon: #5D0E1E;
+  --color-brand-dark-maroon: #3D0B14;
+  --color-brand-gold: #FFD700;
+  --color-brand-saffron: #FF9933;
+  --color-brand-cream: #FFFDF5;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-brand-cream text-brand-dark-maroon font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-brand-dark-maroon;
+  }
+}
+
+/* Indian Vibe Patterns */
+.pattern-mandala {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l-4 12-12 4L2 12l10-10L0 0l12 10 4 12L0 30l12 4 4 12 12 4 4-12 12-4 12 4-10-10 10-10-12 10-4-12L60 30l-12-4-4-12-12-4L30 0z' fill='%235d0e1e' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-md border border-brand-maroon/10;
+}
+
+.glass-dark {
+  @apply bg-brand-maroon/90 backdrop-blur-md border border-white/10;
+}
+
+.glow-gold {
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+}
+
+.glow-maroon {
+  box-shadow: 0 0 30px rgba(93, 14, 30, 0.15);
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+.indian-gradient {
+  background: linear-gradient(135deg, #5D0E1E 0%, #8E2435 100%);
+}
